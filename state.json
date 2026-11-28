@@ -1,7 +1,7 @@
 {
   "0x0a847e73a0618e330d54e26a0789425604e76ddd": {
     "positions": {},
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0xda744273f80b22412417f7cfe0503f3d721f987d": {
     "positions": {
@@ -10,15 +10,15 @@
         "entry_px": "68865.8",
         "leverage": 20,
         "side": "Long",
-        "unrealized_pnl": "-841767.189003",
+        "unrealized_pnl": "-824968.869003",
         "liq_px": "15175.4455526097"
       }
     },
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0x362ad6209a5e904a5569f69884375809c5781d9f": {
     "positions": {},
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0xa559edb06548fb5d9b2066ec43320e5f9726ff95": {
     "positions": {
@@ -27,7 +27,7 @@
         "entry_px": "0.04688",
         "leverage": 5,
         "side": "Long",
-        "unrealized_pnl": "-83637.054159",
+        "unrealized_pnl": "-83286.505527",
         "liq_px": null
       },
       "HYPE": {
@@ -35,23 +35,23 @@
         "entry_px": "82.3152",
         "leverage": 10,
         "side": "Long",
-        "unrealized_pnl": "-397565.58931",
-        "liq_px": "22.340582545"
+        "unrealized_pnl": "-391845.58931",
+        "liq_px": "22.2765917604"
       },
       "XPL": {
         "size": "11019965.0",
         "entry_px": "0.078938",
         "leverage": 10,
         "side": "Long",
-        "unrealized_pnl": "-373894.654627",
+        "unrealized_pnl": "-372946.937637",
         "liq_px": null
       }
     },
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0xbb34960afec64f3f1cc78b0c9c342c4657021696": {
     "positions": {},
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0xbc433ba7c34752448c5361e5ed3038628a1753b0": {
     "positions": {
@@ -60,47 +60,47 @@
         "entry_px": "108250.0",
         "leverage": 20,
         "side": "Short",
-        "unrealized_pnl": "431488.100794",
-        "liq_px": "245767.6953893809"
+        "unrealized_pnl": "430278.116794",
+        "liq_px": "245653.7902115763"
       },
       "ETH": {
         "size": "-180.0",
         "entry_px": "3797.82",
         "leverage": 20,
         "side": "Short",
-        "unrealized_pnl": "387057.689188",
-        "liq_px": "10724.9465754357"
+        "unrealized_pnl": "386427.689188",
+        "liq_px": "10716.2260173638"
       },
       "SOL": {
         "size": "-110.7",
         "entry_px": "210.5426",
         "leverage": 20,
         "side": "Short",
-        "unrealized_pnl": "15513.456105",
-        "liq_px": "14758.478362985"
+        "unrealized_pnl": "15500.614905",
+        "liq_px": "14738.820467711"
       },
       "BNB": {
         "size": "-100.0",
         "entry_px": "883.337",
         "leverage": 10,
         "side": "Short",
-        "unrealized_pnl": "33257.613865",
-        "liq_px": "16423.3247261905"
+        "unrealized_pnl": "33177.713865",
+        "liq_px": "16402.7552075048"
       },
       "kBONK": {
         "size": "-16350733.0",
         "entry_px": "0.002446",
         "leverage": 1,
         "side": "Short",
-        "unrealized_pnl": "6268.632981",
-        "liq_px": "0.0991385484"
+        "unrealized_pnl": "6235.931515",
+        "liq_px": "0.0990098599"
       },
       "HYPE": {
         "size": "50.0",
         "entry_px": "70.6481",
         "leverage": 10,
         "side": "Long",
-        "unrealized_pnl": "-410.707195",
+        "unrealized_pnl": "-398.557195",
         "liq_px": null
       },
       "VVV": {
@@ -108,35 +108,35 @@
         "entry_px": "14.9239",
         "leverage": 3,
         "side": "Short",
-        "unrealized_pnl": "-38825.38465",
-        "liq_px": "452.9184466958"
+        "unrealized_pnl": "-38932.59009",
+        "liq_px": "452.3763962201"
       },
       "PUMP": {
         "size": "-18000000.0",
         "entry_px": "0.002561",
         "leverage": 3,
         "side": "Short",
-        "unrealized_pnl": "428.608504",
-        "liq_px": "0.0907189096"
+        "unrealized_pnl": "356.608504",
+        "liq_px": "0.0906041956"
       },
       "WLFI": {
         "size": "-134750.0",
         "entry_px": "0.061614",
         "leverage": 1,
         "side": "Short",
-        "unrealized_pnl": "5995.245252",
-        "liq_px": "11.2609697954"
+        "unrealized_pnl": "5985.543252",
+        "liq_px": "11.2459047102"
       },
       "ZEC": {
         "size": "-145.0",
         "entry_px": "881.7915",
         "leverage": 3,
         "side": "Short",
-        "unrealized_pnl": "23388.727232",
-        "liq_px": "11667.0856732348"
+        "unrealized_pnl": "23039.277232",
+        "liq_px": "11654.7587637964"
       }
     },
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0xfb996bd6467d1575d338967415dc0ee72c6037f3": {
     "positions": {
@@ -145,11 +145,11 @@
         "entry_px": "2362.35",
         "leverage": 3,
         "side": "Long",
-        "unrealized_pnl": "-404080.3587",
-        "liq_px": "955.5921408549"
+        "unrealized_pnl": "-402214.73307",
+        "liq_px": "952.6865934801"
       }
     },
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0xc6758a779bccee1ef0190dbe8292fdf44076795d": {
     "positions": {
@@ -158,11 +158,11 @@
         "entry_px": "61031.6",
         "leverage": 10,
         "side": "Long",
-        "unrealized_pnl": "-139505.39514",
+        "unrealized_pnl": "-128568.36858",
         "liq_px": "55575.6314350975"
       }
     },
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0x051c2e6d49cf82ebc47f08f9b85800f94fc9693c": {
     "positions": {
@@ -171,39 +171,39 @@
         "entry_px": "56213.7",
         "leverage": 21,
         "side": "Long",
-        "unrealized_pnl": "113289.79599",
-        "liq_px": "24010.944110065"
+        "unrealized_pnl": "117664.58496",
+        "liq_px": "23860.3896514351"
       },
       "SOL": {
         "size": "18937.79",
         "entry_px": "87.0648",
         "leverage": 20,
         "side": "Long",
-        "unrealized_pnl": "-315501.040514",
-        "liq_px": "3.0899932378"
+        "unrealized_pnl": "-313380.008034",
+        "liq_px": "2.6816391304"
       },
       "STRK": {
         "size": "53306458.1000000015",
         "entry_px": "0.06151",
         "leverage": 5,
         "side": "Long",
-        "unrealized_pnl": "-1668548.953094",
-        "liq_px": "0.0043026216"
+        "unrealized_pnl": "-1668015.888513",
+        "liq_px": "0.004112354"
       },
       "XPL": {
         "size": "31099047.0",
         "entry_px": "0.075025",
         "leverage": 10,
         "side": "Long",
-        "unrealized_pnl": "-933383.215613",
-        "liq_px": "0.0029417474"
+        "unrealized_pnl": "-931019.688041",
+        "liq_px": "0.0026925386"
       },
       "AZTEC": {
         "size": "19001599.0",
         "entry_px": "0.012626",
         "leverage": 3,
         "side": "Long",
-        "unrealized_pnl": "-86069.652351",
+        "unrealized_pnl": "-85822.631564",
         "liq_px": null
       },
       "CHIP": {
@@ -211,11 +211,11 @@
         "entry_px": "0.032911",
         "leverage": 3,
         "side": "Long",
-        "unrealized_pnl": "-58821.718947",
+        "unrealized_pnl": "-58475.006377",
         "liq_px": null
       }
     },
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0x56cd86d6ef24a3f51ce6992b7f1db751b0a0276a": {
     "positions": {
@@ -224,19 +224,19 @@
         "entry_px": "154.6032",
         "leverage": 10,
         "side": "Short",
-        "unrealized_pnl": "439907.356522",
-        "liq_px": "388.0336735709"
+        "unrealized_pnl": "439332.643922",
+        "liq_px": "387.9952897134"
       },
       "XRP": {
         "size": "-117345.0",
         "entry_px": "2.516248",
         "leverage": 20,
         "side": "Short",
-        "unrealized_pnl": "185265.021312",
-        "liq_px": "15.0795172964"
+        "unrealized_pnl": "185064.478707",
+        "liq_px": "15.0746196647"
       }
     },
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0x099691c206cb8ceaa41d3b9e55aaf859b2d3f78d": {
     "positions": {
@@ -245,18 +245,18 @@
         "entry_px": "87.6379",
         "leverage": 10,
         "side": "Long",
-        "unrealized_pnl": "-159447.63867",
+        "unrealized_pnl": "-158429.86477",
         "liq_px": "62.320987628"
       }
     },
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0x7ff59a95c9e0b908adfc374139008ecb9a1d126b": {
     "positions": {},
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   },
   "0x6f9d33c906a93ab7595417646d502a12aa50a03b": {
     "positions": {},
-    "last_ts": 1795884036283
+    "last_ts": 1795884635877
   }
 }
