@@ -6,11 +6,11 @@
         "entry_px": "0.0602",
         "leverage": 10,
         "side": "Long",
-        "unrealized_pnl": "-3374.02299",
+        "unrealized_pnl": "-3654.02299",
         "liq_px": "0.0475660919"
       }
     },
-    "last_ts": 1796850070926
+    "last_ts": 1796850644357
   },
   "0xda744273f80b22412417f7cfe0503f3d721f987d": {
     "positions": {
@@ -19,15 +19,15 @@
         "entry_px": "53087.5",
         "leverage": 20,
         "side": "Long",
-        "unrealized_pnl": "-117312.97618",
+        "unrealized_pnl": "-113279.64418",
         "liq_px": null
       }
     },
-    "last_ts": 1796850070926
+    "last_ts": 1796850644357
   },
   "0x362ad6209a5e904a5569f69884375809c5781d9f": {
     "positions": {},
-    "last_ts": 1796850070926
+    "last_ts": 1796850644357
   },
   "0xa559edb06548fb5d9b2066ec43320e5f9726ff95": {
     "positions": {
@@ -36,11 +36,11 @@
         "entry_px": "78.3004",
         "leverage": 10,
         "side": "Long",
-        "unrealized_pnl": "-384385.58931",
+        "unrealized_pnl": "-384085.58931",
         "liq_px": "37.5847274016"
       }
     },
-    "last_ts": 1796850070926
+    "last_ts": 1796850644357
   },
   "0xbb34960afec64f3f1cc78b0c9c342c4657021696": {
     "positions": {},
@@ -257,6 +257,6 @@
   },
   "0x6f9d33c906a93ab7595417646d502a12aa50a03b": {
     "positions": {},
-    "last_ts": 1796850070926
+    "last_ts": 1796850644357
   }
 }
